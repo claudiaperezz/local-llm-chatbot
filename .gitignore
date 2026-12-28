@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# Local data and secrets
+.env
+.env.*
+!.env.example
+*.sqlite3
+
+# Node
+node_modules/
+.next/
+
+# Editors and systems
+.vscode/
+.zed/
+.DS_Store
