@@ -1,7 +1,5 @@
 # Local LLM Chatbot
 
-![A chat window running on a laptop](docs/images/cover.png)
-
 A complete chat application whose language model runs on your own machine instead of in the cloud. It has accounts, saved conversations, message limits and an admin panel, and it starts with one command.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js) ![React](https://img.shields.io/badge/React-19-20232A?logo=react) ![Django](https://img.shields.io/badge/Django-6-092E20?logo=django) ![Ollama](https://img.shields.io/badge/Ollama-Llama%203.2-111111) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
